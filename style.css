@@ -1,0 +1,164 @@
+body{
+  background:#f6f7fb;
+  font-family: system-ui, sans-serif;
+}
+
+/* NAVBAR */
+.brand-icon{
+  width:44px;height:44px;
+  background:#6c4df6;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:20px;
+}
+
+/* GENERAL CARD STYLE */
+.card-box{
+  background:#fff;
+  border:1px solid #e5e7eb;
+  border-radius:18px;
+  padding:20px;
+}
+
+/* STATS */
+.stat-card{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+/* ICONS */
+.icon{
+  width:48px;
+  height:48px;
+  border-radius:14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:20px;
+}
+.blue{
+    background:#3b82f6;
+}
+.orange{
+    background:#f59e0b;
+}
+.red{
+    background:#ef4444;
+}
+
+/* avatar */
+
+.avatar-wrapper {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  overflow: hidden;         
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         
+}
+
+/* SEARCH */
+.search{
+  border-radius:16px;
+  padding:14px 18px;
+  border:1px solid #e5e7eb;
+}
+
+/* SIDE */
+.side-title{
+  font-weight:600;
+}
+.contacts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.contact-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.contact-header {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.avatar2 {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #7f7cff, #a78bfa);
+  color: #fff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.contact-info h5 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.contact-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  background: #f3e8ff;
+  color: #7c3aed;
+  margin-top: 8px;
+}
+
+
+.empty{
+  color:#9ca3af;
+}
+
+/* change img */
+.avatar-preview {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RESPONSIVE */
+@media(max-width:991px){
+  .right-col{
+    margin-top:30px;
+  }
+}
